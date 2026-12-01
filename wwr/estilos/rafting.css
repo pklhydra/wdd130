@@ -31,6 +31,7 @@ header {
     display: grid;
     grid-template-columns: 1fr 2fr;
     background-color: var(--cor-destaque1);
+    color: var(--cor-texto1);
     margin-bottom: 20px;
 }
 
@@ -186,6 +187,10 @@ form {
 
 .motivo .h2 {
     margin-bottom: 20px;
+}
+
+.motivo {
+    border: 0;
 }
 
 .radio {
