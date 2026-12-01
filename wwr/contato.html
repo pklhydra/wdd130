@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contato Splash</title>
+    <title>Fale Conosco e o nome da empresa de rafting</title>
     <meta name="description" content="Site de contato, para clientes agendar um contato atraves de nossos canais oficiais">
     <meta name="author" content="Yan Antunes Machado">
     <link rel="stylesheet" href="estilos/rafting.css">
@@ -20,21 +20,20 @@
     </header>
 
     <main>
-        <section class="endress">
-            <h1>Companhia de Rafting em Corredeiras</h1>
-            <h4>123 Rua Principal do Rio</h4>
-            <h4>Foz do Iguaçu, Paraná</h4>
-            <h4>+55 45 99999-9999</h4>
-            <h4>info@correiras.com</h4>
-        </section>
-
         <div class="hero2">
+            <section class="endress">
+                <h1>Companhia de Rafting em Corredeiras</h1>
+                <h4>123 Rua Principal do Rio</h4>
+                <h4>Foz do Iguaçu, Paraná</h4>
+                <h4>+55 45 99999-9999</h4>
+                <h4>info@correiras.com</h4>
+            </section>
             <section>
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115219.22799592942!2d-54.62909977555296!3d-25.518354396436052!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f690ebae530a43%3A0x21979473b4c4a952!2sFoz%20do%20Igua%C3%A7u%2C%20PR!5e0!3m2!1spt-BR!2sbr!4v1795990054214!5m2!1spt-BR!2sbr" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115219.22799592942!2d-54.62909977555296!3d-25.518354396436052!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f690ebae530a43%3A0x21979473b4c4a952!2sFoz%20do%20Igua%C3%A7u%2C%20PR!5e0!3m2!1spt-BR!2sbr!4v1795990054214!5m2!1spt-BR!2sbr" width="400" height="300" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </section>
 
             <section class="form">
-                <form action="">
+                <form action="contato">
                     <div class="info">
                             <div class="nome">
                             <label for="">Nome</label>
@@ -49,9 +48,9 @@
                     <div class="motivo">
                         <label for="">Propósito da Mensagem</label>
                         <div class="radio">
-                            <label for=""><input type="radio"> Dúvida Geral</label>
-                            <label for=""><input type="radio"> Pergunta sobre Reserva</label>
-                            <label for=""><input type="radio"> Sugestao</label>
+                            <label><input type="radio" name="mensagem" id="duvida"> Dúvida Geral</label>
+                            <label><input type="radio" name="mensagem" id="question"> Pergunta sobre Reserva</label>
+                            <label><input type="radio" name="sugestao" id="sugestao"> Sugestao</label>
                         </div>
                     </div>
 
