@@ -36,12 +36,10 @@
                 <form action="contato">
                     <div class="info">
                             <div class="nome">
-                            <label for="">Nome</label>
-                            <input type="text" placeholder="Digite aqui">
+                            <label>Nome <input type="text" name="nome" id="nome" placeholder="Digite aqui"></label>
                             </div>
                             <div class="email">
-                            <label for="">Email</label>
-                            <input type="text" placeholder="Digite aqui">
+                            <label>Email <input type="text" name="email" id="email" placeholder="Digite aqui"></label>
                             </div>
                     </div>
 
@@ -50,21 +48,21 @@
                         <div class="radio">
                             <label><input type="radio" name="mensagem" id="duvida"> Dúvida Geral</label>
                             <label><input type="radio" name="mensagem" id="question"> Pergunta sobre Reserva</label>
-                            <label><input type="radio" name="sugestao" id="sugestao"> Sugestao</label>
+                            <label><input type="radio" name="mensagem" id="sugestao"> Sugestao</label>
                         </div>
                     </div>
 
                     <div class="mensagem">
                         <label for="">Mensagem</label>
-                        <textarea name="" id="" rows="4" placeholder="Digite aqui"></textarea>
+                        <textarea name="mensagem" id="mensagem" rows="4" placeholder="Digite aqui"></textarea>
                     </div>
 
                     <div class="checkbox">
-                        <input type="checkbox"> Por favor, me inscreva na newsletter mensal
+                        <label ><input type="checkbox" name="checkbox" id="checkbox"> Por favor, me inscreva na newsletter mensal</label>
                     </div>
 
                     <div class="subbmit">
-                        <input type="submit" value="Entrar em Contato!">
+                        <label><input type="submit" name="subbmit" id="subbmit" value="Entrar em Contato!"></label>
                     </div>
                 </form>
             </section>
@@ -73,7 +71,7 @@
             <div class="funcionario">
                 <h2>Estamos Aqui para Serví-lo</h2>
                 <figure>
-                    <img src="imagens/Ravi.jpg" alt="funcionario ravi" width="150px">
+                    <img src="imagens/ravi.jpg" alt="funcionario ravi" width="150px">
                     <figcaption>Ravi</figcaption>
                 </figure>
                 <figure>
