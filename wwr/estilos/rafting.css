@@ -2,6 +2,7 @@
 :root {
     --cor-primaria: #007791;
     --cor-destaque1: #162e4d;
+    --cor-destaque-transparent: #162e4dd0;
     --cor-texto1: #ffffff;
     --cor-border: black;
     --fonte-titulo: "Agrave Pro", cursive;
@@ -276,29 +277,10 @@ footer a {
     height: 30px;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* Página: Sobre (sobre.html) */
 .hero {
     position: relative;
     width: 100%;
-    border: solid 2px var(--cor-border);
 }
 
 .hero h1 {
@@ -335,7 +317,7 @@ footer a {
 .history {
     display: grid;
     grid-template-columns: 2fr 1fr 2fr;
-    border: solid 1px var(--cor-border);
+    border-bottom: solid 1px var(--cor-border);
     margin: 20px 0;
 }
 
@@ -357,7 +339,7 @@ footer a {
 .aventuras {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    border: solid 1px var(--cor-border);
+    border-bottom: solid 1px var(--cor-border);
     margin: 0 0 20px 0;
     text-align: center;
 }
@@ -380,6 +362,107 @@ footer a {
 }
 
 /* Página: Passeios (passeios.html) - adicione as regras dessa página aqui */
+
+.passeios  {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+    padding-bottom: 30px;
+    border-bottom: solid 1px;
+}
+
+.passeios figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.passeios figure:last-child {
+    grid-column: span 2;
+}
+
+.passeios figure img {
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    height: auto;
+}
+
+.passeios figcaption {
+    position: absolute;
+    justify-content: center;
+    text-align: center;
+    background-color: var(--cor-destaque-transparent);
+    width: 350px;
+    border-radius: 8px;
+    color: var(--cor-texto1);
+    bottom: 10px;
+}
+
+.passeios figcaption p {
+    margin: 6px 0 0;
+    padding: 0;
+}
+
+.tabela {
+    border-bottom: solid 1px;
+    padding-bottom: 40px;
+}
+
+.tabela table {
+    width: 100%;
+    border-collapse: collapse;
+
+}
+.table th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+.tabela th {
+    background-color: #f4f4f4;
+}
+
+.contato {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: solid 1px;
+    padding-bottom: 40px;
+}
+
+.botao-fale-conosco {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    width: 250px;
+    height: 70px;
+    background-color: var(--cor-destaque1);
+    border-radius: 12px;
+    text-align: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.botao-fale-conosco:hover {
+    background-color: var(--cor-primaria);
+}
+
+.contato a {
+    text-decoration: none;
+
+    color: var(--cor-texto1);
+
+}
+
+
+
+
+
 /* Página: Contato (contato.html) */
 .hero2 {
     display: grid;
